@@ -1,0 +1,7 @@
+Benchmark                     (capacity)    (mode)   Mode  Cnt           Score           Error  Units
+HeapOffBufferBenchmark.read         1024    SHARED  thrpt    6  1106792945,865 ±   1250995,237  ops/s
+HeapOffBufferBenchmark.read         1024  CONFINED  thrpt    6  1106163727,523 ±   2910387,105  ops/s
+HeapOffBufferBenchmark.read         8192    SHARED  thrpt    6  1107004730,989 ±    247675,228  ops/s
+HeapOffBufferBenchmark.read         8192  CONFINED  thrpt    6  1081741976,779 ± 108907267,721  ops/s
+HeapOffBufferBenchmark.write        1024    SHARED  thrpt    6    22917241,058 ±   1393590,867  ops/s
+HeapOffBufferBenchmark.write        8192    SHARED  thrpt    6    26894203,750 ±   3990912,223  ops/s

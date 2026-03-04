@@ -1,0 +1,4 @@
+buffer:
+  capacity: 65536
+  modeBuffer: CONFINED
+  alignment: 64
